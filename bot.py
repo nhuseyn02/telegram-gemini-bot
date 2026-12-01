@@ -28,7 +28,7 @@ if not GEMINI_API_KEY:
 
 # ---------- Gemini quraşdırması ----------
 genai.configure(api_key=GEMINI_API_KEY)
-model = genai.GenerativeModel("gemini-2.0-flash")
+model = genai.GenerativeModel("gemini-3.1-flash-lite")
 
 # Hər istifadəçinin söhbət tarixçəsini yaddaşda saxlamaq üçün (sadə versiya)
 user_chats = {}
